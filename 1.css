@@ -1,0 +1,202 @@
+header {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    background: linear-gradient(90deg, #004d4d, #009999);
+    color: #f2f2f2;
+}
+
+dl {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-evenly;
+    text-decoration: none;
+}
+
+a {
+    text-decoration: none;
+    color: #e0e0e0;
+}
+a:hover {
+    color: #00cccc;
+}
+
+#summary {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-evenly;
+    height: 60vh;
+    align-items: center;
+    background: linear-gradient(135deg, #b3d9d9, #ccffff);
+    flex-wrap: wrap;
+    color: #222;
+    text-align: start;
+    font-size: large;
+}
+
+#profileImage {
+    width: 300px;
+    height: 300px;
+    border-radius: 20px;
+}
+#profileImage:hover {
+    box-shadow: 0px 5px 5px 5px #00cccc;
+    width: 220px;
+    height: 180px;
+    transition: 0.5s ease 0.5s;
+}
+
+.button {
+    align-items: center;
+    border-radius: 20px;
+    background: linear-gradient(90deg, #008080, #00b3b3);
+    color: white;
+    width: 120px;
+    height: 40px;
+    border: 1px solid #ccc;
+    margin: 10px;
+    cursor: pointer;
+}
+.button:hover {
+    box-shadow: 0px 5px 5px 5px #005959;
+    transform: scale(0.95);
+}
+
+.about {
+    background: linear-gradient(135deg, #99b3b3, #b3d9d9);
+    color: #222;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    padding: 80px;
+    font-size: large;
+    border-top: 3px solid #007373;
+}
+
+.div {
+    border-radius: 20px;
+    background: linear-gradient(120deg, #66b2b2, #80cccc);
+    color: #111;
+    width: 300px;
+    height: 150px;
+    border: 1px solid #ccc;
+}
+
+.side {
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    justify-content: space-evenly;
+    align-items: center;
+    text-align: center;
+}
+
+.skills {
+    background: linear-gradient(135deg, #80cccc, #b3ffff);
+    color: #222;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    padding: 80px;
+}
+
+.projectsdiv {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-evenly;
+    flex-wrap: wrap;
+    align-items: center;
+    margin-bottom: 30px;
+    border-radius: 20px;
+    background: linear-gradient(120deg, #99cccc, #ccffff);
+    color: #111;
+    width: 280px;
+    height: 350px;
+    border: 1px solid #ccc;
+    padding: 70px 80px;
+}
+
+.grid {
+    display: grid;
+    grid-template-columns: 40% 40%;
+    padding-left: 150px;
+}
+
+.button1 {
+    background: linear-gradient(90deg, #669999, #80b3b3);
+    color: white;
+    width: 300px;
+    height: 40px;
+    border: 1px solid #ccc;
+    margin: 10px;
+}
+
+.contact {
+    background: linear-gradient(135deg, #668c8c, #80b3b3);
+    color: white;
+    text-align: center;
+    padding: 50px 80px 100px;
+    font-size: large;
+    margin-top: -21px;
+}
+
+.form {
+    background: linear-gradient(135deg, #99bfbf, #b3d9d9);
+    padding: 20px 30px;
+}
+.form input,
+.form textarea {
+    color: white;
+    background: linear-gradient(135deg, #80a8a8, #99cccc);
+    border: 1px solid #ccc;
+}
+.form input::placeholder,
+.form textarea::placeholder {
+    color: #f2f2f2;
+}
+
+.button2 {
+    background: linear-gradient(90deg, #80b3b3, #99cccc);
+    color: white;
+    width: 300px;
+    height: 40px;
+    border: 1px solid #ccc;
+    margin: 40px 10px 10px;
+    text-align: start;
+}
+
+.footer {
+    background: linear-gradient(90deg, #004d4d, #007373);
+    display: flex;
+    flex-wrap: wrap;
+    padding-left: 130px;
+    color: #f2f2f2;
+}
+
+.icon {
+    background: linear-gradient(135deg, #b3d9d9, #ccffff);
+    border: 1px solid #99cccc;
+    border-radius: 20px;
+    margin-left: 10px;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-evenly;
+    height: 30px;
+    margin-top: 15px;
+    width: 30px;
+    color: #004d4d;
+}
+.icon:hover {
+    background: linear-gradient(135deg, #00cccc, #00b3b3);
+    color: white;
+    transition: 0.3s ease;
+}
+
+.summaryarrow {
+    background: linear-gradient(90deg, #007373, #00cccc);
+    text-align: center;
+    padding-bottom: 30px;
+    color: white;
+}
